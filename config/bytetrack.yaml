@@ -1,0 +1,8 @@
+# Local ByteTrack configuration (read by Ultralytics from this file; no download needed).
+tracker_type: bytetrack
+track_high_thresh: 0.25   # first association threshold
+track_low_thresh: 0.1     # second association threshold
+new_track_thresh: 0.25    # threshold to start a new track
+track_buffer: 30          # frames to keep a lost track alive
+match_thresh: 0.8         # matching threshold for association
+fuse_score: True

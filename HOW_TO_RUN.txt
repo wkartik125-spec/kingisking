@@ -1,0 +1,114 @@
+==========================================
+ EYES OF THE DEVIL - HOW TO RUN (EASY)
+ Finds Drone, Bird and Helicopter in video
+==========================================
+
+NOTE: This is a student project. The answers are guesses by AI.
+A person must check them. It is not a weapon.
+
+YOU NEED
+  - Windows 10 or 11
+  - 8 GB RAM and 8 GB free space
+  - Python 3.12  (do NOT use 3.13 or newer)
+  - Internet only for Step 3. After that, no internet needed.
+
+------------------------------------------
+STEP 1: Install Python (only once)
+------------------------------------------
+  1. Go to  python.org/downloads/windows
+  2. Download Python 3.12 and open it.
+  3. VERY IMPORTANT: tick the box  "Add python.exe to PATH"
+  4. Click "Install Now".
+
+------------------------------------------
+STEP 2: Open the project folder
+------------------------------------------
+  1. Right-click the zip file -> "Extract All".
+  2. Put it in a short folder, like  C:\Projects
+  3. Open the folder. You must see these 3 things:
+        app.py
+        SETUP_FIRST_TIME.bat
+        START_APP.bat
+  4. Open the "models" folder. The file  best.pt  must be there.
+
+------------------------------------------
+STEP 3: Setup (only once, 10 to 20 minutes)
+------------------------------------------
+  1. Turn on the internet.
+  2. Double-click  SETUP_FIRST_TIME.bat
+  3. A black window opens. Wait. Do not close it.
+  4. When you see "Setup finished", press any key.
+
+------------------------------------------
+STEP 4: Start the app (every time)
+------------------------------------------
+  1. Double-click  START_APP.bat
+  2. Wait a few seconds. The browser opens.
+     If not, open Chrome and type:  localhost:8501
+  3. Keep the black window open while you use the app.
+
+------------------------------------------
+STEP 5: Test the video
+------------------------------------------
+  1. Click "Model Management" on the left.
+     It should say "loaded".
+  2. Click "Recorded Video Detection".
+  3. Upload a short .mp4 video of the sky.
+  4. Use these settings:
+        Confidence ............. 0.35
+        Processing width ....... 640
+        Process every frame .... 2
+        Max frames ............. 300
+  5. Click start and wait.
+  6. See the result video, the counts and the table.
+
+------------------------------------------
+STEP 6: Test the camera (optional)
+------------------------------------------
+  1. Click "Live Camera Detection".
+  2. Click Start. Click Allow if Windows asks.
+  3. Click Stop when done.
+
+------------------------------------------
+STEP 7: Close the app
+------------------------------------------
+  Close the black window. That is all.
+  Next time, do only Step 4.
+
+------------------------------------------
+PROBLEMS?
+------------------------------------------
+ "python is not recognized"
+    Install Python again. Tick "Add python.exe to PATH".
+
+ Setup shows red errors
+    Check that the internet is on and Python is 3.12.
+    If a folder named .venv exists, delete it. Run setup again.
+
+ "Please run SETUP_FIRST_TIME.bat first"
+    Do Step 3.
+
+ "best.pt is missing"
+    Put best.pt inside the "models" folder.
+
+ Browser is empty
+    Type  localhost:8501  in the browser.
+    The black window must stay open.
+
+ Camera does not open
+    Close Zoom or Teams. Then try again.
+
+ Too slow
+    Use the settings in Step 5. A PC without a graphics card
+    works, but it is slower.
+
+------------------------------------------
+THINGS TO KNOW
+------------------------------------------
+  - It learned from a small public dataset. On other videos
+    it can make mistakes, mostly on tiny, far objects.
+  - It never saw airplanes.
+  - One object can get many track numbers. So the number of
+    track IDs is NOT the number of objects.
+  - Always check the results with your own eyes.
+==========================================

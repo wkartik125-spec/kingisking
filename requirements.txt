@@ -1,0 +1,14 @@
+# EYES OF THE DEVIL - Python dependencies (all open source, all run locally).
+# One-time internet access is needed ONLY to install these. Afterwards the app works offline.
+# Ranges (not pins) are used on purpose; see docs/installation.md for the tested-version note.
+streamlit>=1.41
+ultralytics>=8.3.0
+torch>=2.2
+torchvision>=0.17
+opencv-python>=4.9
+numpy>=1.26
+pandas>=2.1
+plotly>=5.20
+PyYAML>=6.0
+lapx>=0.5.5        # needed by ByteTrack; installing it now stops Ultralytics from trying to auto-install it later
+pytest>=8.0

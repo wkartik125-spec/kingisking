@@ -1,0 +1,17 @@
+[server]
+address = "127.0.0.1"      # localhost only: not exposed to the network
+headless = false
+maxUploadSize = 2048       # MB, for large video uploads
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false   # no telemetry
+serverAddress = "127.0.0.1"
+
+[theme]
+base = "dark"
+primaryColor = "#3b82f6"
+backgroundColor = "#0b1220"
+secondaryBackgroundColor = "#111b2e"
+textColor = "#e6edf7"
+font = "sans serif"

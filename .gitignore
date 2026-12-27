@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+# superseded copies kept locally only; pytest already skips them (see pytest.ini)
+update_backup/
+# packaged archives are build output, not source
+*.zip
+# local data and results
+data/eyes_of_the_devil.db
+data/raw/*
+data/extracted_frames/*
+data/annotated/*
+data/processed/*
+data/dataset/*
+data/tmp/*
+outputs/videos/*
+outputs/reports/*
+outputs/exports/*
+outputs/logs/*
+outputs/training/*
+models/*.pt
+models/base/
+!**/.gitkeep
+!models/README.md

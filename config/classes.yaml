@@ -1,0 +1,11 @@
+# Class mapping for EYES OF THE DEVIL.
+# This mapping is FIXED: a custom model must use exactly these IDs and names.
+# colors are BGR (OpenCV order) used when drawing boxes.
+names:
+  0: Drone
+  1: Bird
+  2: Helicopter
+colors:
+  0: [60, 76, 231]     # Drone      - red
+  1: [113, 204, 46]    # Bird       - green
+  2: [0, 165, 255]     # Helicopter - orange
